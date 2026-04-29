@@ -1,0 +1,11 @@
+alice
+faculty123
+2
+CS101
+2024-01-15
+3
+CS101
+4
+CS101
+report_cs101.csv
+5

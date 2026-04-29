@@ -1,0 +1,5 @@
+"Student ID","Student Name","Course ID","Course Name","Total Classes","Classes Attended","Percentage","Warning","Classes Needed for 75%","Planned Classes","Future Classes Needed"
+"S007","Iris West","CS101","Data Structures","8","3","37.5","true","12","45","31"
+"S004","Frank Castle","CS101","Data Structures","8","1","12.5","true","20","45","33"
+"S001","Charlie Brown","CS101","Data Structures","8","5","62.5","true","4","45","29"
+"S002","Diana Prince","CS101","Data Structures","8","8","100.0","false","0","45","26"

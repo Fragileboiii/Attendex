@@ -1,0 +1,16 @@
+admin
+Admin@123
+4
+CSE
+11
+CSE
+12
+CS101
+13
+S001
+15
+16
+CS101
+Data Structures
+45
+17
